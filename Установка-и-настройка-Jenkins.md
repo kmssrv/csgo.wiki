@@ -31,7 +31,7 @@ jenkins.service - Jenkins Continuous Integration Server
 cat /var/lib/jenkins/secrets/initialAdminPassword
 ```
 Перейти в веб-консоль Jenkins http://your-jenkins-server:8080/, используя пароль по умолчанию
-![](img/jenkins-001.png)
+![](https://raw.githubusercontent.com/kmssrv/csgo/main/jenkins-install/img/jenkins-001.png)
 
 Установить рекомендуемые плагины
 ![](img/jenkins-002.png)
